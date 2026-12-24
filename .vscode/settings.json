@@ -1,0 +1,4 @@
+{
+    "claudeCodeChat.permissions.yoloMode": true,
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe"
+}

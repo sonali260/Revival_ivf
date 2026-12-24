@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Revival IVF</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="/static/styles.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>REVIVAL IVF</h1>
+    <p>AI-Based Embryo Time-Lapse Monitoring</p>
+</header>
+
+<main>
+
+    <section class="card">
+
+        <h2>Upload Embryo Images</h2>
+
+        <form id="imageForm">
+
+            <label>Patient Code</label>
+
+            <input
+                type="text"
+                id="patientCode"
+                required
+            >
+
+            <label>Embryo Code</label>
+
+            <input
+                type="text"
+                id="embryoCode"
+                required
+            >
+
+            <label>Capture Times (one per image)</label>
+
+            <textarea
+                id="captureTimes"
+                placeholder="2026-11-29T10:00:00+05:30"
+                required
+            ></textarea>
+
+            <label>Select Images</label>
+
+            <input
+                type="file"
+                id="images"
+                accept=".jpg,.jpeg,.png"
+                multiple
+                required
+            >
+
+            <button type="submit">
+                Upload Images
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="card">
+
+        <h2>Upload Time-Lapse Video</h2>
+
+        <form id="videoForm">
+
+            <label>Patient Code</label>
+
+            <input
+                type="text"
+                id="videoPatient"
+                required
+            >
+
+            <label>Embryo Code</label>
+
+            <input
+                type="text"
+                id="videoEmbryo"
+                required
+            >
+
+            <label>Video</label>
+
+            <input
+                type="file"
+                id="video"
+                accept=".mp4,.avi,.mov"
+                required
+            >
+
+            <label>Frame Extraction Interval (seconds)</label>
+
+            <input
+                type="number"
+                id="interval"
+                value="60"
+                min="1"
+            >
+
+            <button type="submit">
+                Upload Video
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="card">
+
+        <h2>Embryo Sessions</h2>
+
+        <button onclick="loadSessions()">
+            Refresh Sessions
+        </button>
+
+        <div id="sessions"></div>
+
+    </section>
+
+
+    <section class="card">
+
+        <h2>Developmental Observation</h2>
+
+        <form id="eventForm">
+
+            <label>Session ID</label>
+
+            <input
+                type="number"
+                id="sessionId"
+                required
+            >
+
+            <label>Developmental Event</label>
+
+            <select id="eventName">
+
+                <option>Pronuclear observation</option>
+                <option>Cleavage</option>
+                <option>Compaction</option>
+                <option>Morula</option>
+                <option>Blastocyst</option>
+                <option>Hatching observation</option>
+
+            </select>
+
+            <label>Observation Time</label>
+
+            <input
+                type="datetime-local"
+                id="eventTime"
+                required
+            >
+
+            <label>Notes</label>
+
+            <textarea id="notes"></textarea>
+
+            <button type="submit">
+                Save Observation
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

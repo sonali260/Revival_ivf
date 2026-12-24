@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f7fb;
+
+    color: #263238;
+}
+
+header {
+
+    background: #173b57;
+
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+main {
+
+    width: 90%;
+
+    max-width: 850px;
+
+    margin: 25px auto;
+}
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #00000015;
+}
+
+h2 {
+
+    color: #173b57;
+}
+
+label {
+
+    display: block;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+}
+
+input, textarea, select {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 7px;
+
+    border: 1px solid #ccd5df;
+
+    border-radius: 5px;
+}
+
+textarea {
+
+    min-height: 75px;
+}
+
+button {
+
+    background: #167d91;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    margin-top: 18px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+button:hover {
+
+    background: #105f70;
+}
+
+.session {
+
+    border: 1px solid #ddd;
+
+    padding: 15px;
+
+    margin-top: 12px;
+
+    border-radius: 5px;
+}
