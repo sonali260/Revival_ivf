@@ -18,28 +18,11 @@
 - **Doctor Portal:** Patient management, AI embryo upload & analysis, embryo gallery, comparison, Day 1–7 timeline, time-lapse lab, treatment milestones, follow-up reminders, doctor notes, analytics, PDF reports, and telehealth.
 - **Patient Portal:** Appointments, medication schedules, clinical summaries, **Patient Copilot** (with strict confidentiality guard), and **WebRTC** video consultations with live persistent chat.
 - **Security:** Role-based access control (`doctor` / `patient`), **JWT** (`HS256`) authentication, **bcrypt** password hashing, and audit logging.
-
----
-
-## Web Application Screenshots
-
-| Landing Page | Embryo Upload |
-|---|---|
-| ![Landing Page](01-landing-page.jpg) | ![Embryo Upload](02-embryo-upload.jpg) |
-
-| AI Analysis & Grad-CAM Result | Patient Dashboard & Copilot |
-|---|---|
-| ![AI Analysis Result](03-ai-analysis-result.jpg) | ![Patient Dashboard with Copilot](04-patient-dashboard-copilot.jpg) |
-
 ---
 
 ## System Architecture
 
 Three-tier architecture: **Next.js 16 (TypeScript)** frontend, **FastAPI (Python)** backend with PyTorch/OpenCV/ReportLab services, and **SQLite** (14 tables via SQLAlchemy).
-
-![System Architecture](05-system-architecture.png)
-
----
 
 ## Model & Evaluation Results
 
@@ -58,9 +41,6 @@ Three-tier architecture: **Next.js 16 (TypeScript)** frontend, **FastAPI (Python
 | **Expansion (EXP)** | 298 | **81.21%** |
 | **Inner Cell Mass (ICM)** | 238 | **65.13%** |
 | **Trophectoderm (TE)** | 234 | **57.69%** |
-
-![Test Accuracy](06-test-accuracy.png)
-
 ---
 
 ## Tech Stack
